@@ -10,6 +10,11 @@ public abstract class Carte {
         this.coutEnergie = energie;
     }
 
+    public Carte(String nom, int energie){
+        this.nom = nom;
+        this.coutEnergie = energie;
+    }
+
     public String getId(){
         return identifiant;
     }
