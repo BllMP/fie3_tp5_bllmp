@@ -1,0 +1,6 @@
+# Java
+*.class
+
+# Dossiers de compilation
+bin/
+out/
