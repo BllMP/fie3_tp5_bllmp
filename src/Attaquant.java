@@ -1,3 +1,3 @@
 public interface Attaquant {
-    public void attaque(Attaquable cible);
+    public void attaquer(Attaquable cible);
 }
